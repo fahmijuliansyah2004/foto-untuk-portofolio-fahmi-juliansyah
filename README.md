@@ -1,4 +1,5 @@
 # foto-untuk-portofolio-fahmi-juliansyah
+![image alt](https://github.com/fahmijuliansyah2004/foto-untuk-portofolio-fahmi-juliansyah/blob/main/0.png?raw=true)
 ![image alt](https://github.com/fahmijuliansyah2004/foto-untuk-portofolio-fahmi-juliansyah/blob/main/1.png?raw=true)
 ![image alt](https://github.com/fahmijuliansyah2004/foto-untuk-portofolio-fahmi-juliansyah/blob/main/2.jpeg?raw=true)
 ![image alt](https://github.com/fahmijuliansyah2004/foto-untuk-portofolio-fahmi-juliansyah/blob/main/3.jpeg?raw=true)
