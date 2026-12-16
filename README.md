@@ -16,3 +16,4 @@
 ![image alt](https://github.com/fahmijuliansyah2004/foto-untuk-portofolio-fahmi-juliansyah/blob/main/14.png?raw=true)
 ![image alt](https://github.com/fahmijuliansyah2004/foto-untuk-portofolio-fahmi-juliansyah/blob/main/15.png?raw=true)
 ![image alt](https://github.com/fahmijuliansyah2004/foto-untuk-portofolio-fahmi-juliansyah/blob/main/16.png?raw=true)
+![image alt](https://github.com/fahmijuliansyah2004/foto-untuk-portofolio-fahmi-juliansyah/blob/main/Minimalist%20White%20Geometric%20Monogram.png?raw=true)
